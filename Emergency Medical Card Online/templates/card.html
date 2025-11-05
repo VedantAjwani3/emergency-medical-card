@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Emergency Medical Card</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #e6f0ff, #ffffff);
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh;
+}
+.card {
+  width: 350px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+h2 {
+  color: #004aad;
+  text-align: center;
+}
+p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h2>Emergency Medical Card</h2>
+    {% for key, value in details.items() %}
+      <p><strong>{{ key }}:</strong> {{ value }}</p>
+    {% endfor %}
+  </div>
+</body>
+</html>
